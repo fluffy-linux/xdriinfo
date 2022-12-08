@@ -112,6 +112,8 @@ int main (int argc, char *argv[]) {
 	    return 1;
 	}
     }
+    else
+        screenNum = -1;
 
   /* driver command needs a valid screen number */
     if (func == DRIVER && screenNum == -1) {
