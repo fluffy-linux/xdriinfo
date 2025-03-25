@@ -86,6 +86,9 @@ int main (int argc, char *argv[]) {
 	} else if (!strcmp (argv[i], "-version")) {
 	    puts(PACKAGE_STRING);
 	    return 0;
+	} else if (!strcmp (argv[i], "-help")) {
+	    printUsage ();
+	    return 0;
 	} else {
 	    fprintf (stderr, "%s: unrecognized argument '%s'\n",
 		     argv[0], argv[i]);
