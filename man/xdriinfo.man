@@ -1,4 +1,4 @@
-.TH xdriinfo 1 __vendorversion__
+.TH xdriinfo 1 2025-03-24 __vendorversion__
 .SH NAME
 xdriinfo \- query configuration information of DRI drivers
 .SH SYNOPSIS

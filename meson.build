@@ -25,7 +25,7 @@
 project(
   'xdriinfo',
   'c',
-  version: '1.0.7',
+  version: '1.0.8',
   license: 'MIT',
   license_files: 'COPYING',
   meson_version: '>= 1.3.0',
