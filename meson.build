@@ -48,7 +48,7 @@ if not dep_libgl.found()
   if not cc.has_function('glXGetProcAddressARB', required: false,
                          dependencies: [dep_libx11, dep_glproto])
     dep_libgl = cc.find_library('GL', required: true)
-  
+
   endif
 endif
 deps = [dep_libx11, dep_glproto, dep_libgl]
